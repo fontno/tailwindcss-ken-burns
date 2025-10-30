@@ -1,0 +1,18 @@
+{
+  "name": "tailwindcss-ken-burns",
+  "version": "1.0.0",
+  "description": "A Tailwind CSS plugin for Ken Burns zoom and pan effects",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": ["tailwindcss", "tailwind", "plugin", "ken-burns", "animation", "zoom", "pan"],
+  "author": "Brian Fontenot",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontno/tailwindcss-ken-burns.git"
+  },
+  "peerDependencies": {
+    "tailwindcss": ">=3.0.0"
+  },
+  "files": ["index.js", "index.d.ts", "README.md"]
+}
